@@ -1,0 +1,50 @@
+{
+ "piece-001": {
+  "cut": [
+   "piece-001-front-cut.webp",
+   "piece-001-back-cut.webp",
+   "piece-001-profile-cut.webp",
+   "piece-001-detail-cut.webp"
+  ],
+  "bg": [
+   "piece-001-front-bg.jpg",
+   "piece-001-back-bg.jpg"
+  ]
+ },
+ "piece-002": {
+  "cut": [
+   "piece-002-front-cut.webp",
+   "piece-002-back-cut.webp",
+   "piece-002-profile-cut.webp",
+   "piece-002-detail-cut.webp"
+  ],
+  "bg": [
+   "piece-002-front-bg.jpg",
+   "piece-002-back-bg.jpg"
+  ]
+ },
+ "piece-003": {
+  "cut": [
+   "piece-003-front-cut.webp",
+   "piece-003-back-cut.webp",
+   "piece-003-profile-cut.webp",
+   "piece-003-detail-cut.webp"
+  ],
+  "bg": [
+   "piece-003-front-bg.jpg",
+   "piece-003-back-bg.jpg"
+  ]
+ },
+ "piece-004": {
+  "cut": [
+   "piece-004-front-cut.webp",
+   "piece-004-back-cut.webp",
+   "piece-004-profile-cut.webp",
+   "piece-004-detail-cut.webp"
+  ],
+  "bg": [
+   "piece-004-front-bg.jpg",
+   "piece-004-back-bg.jpg"
+  ]
+ }
+}
